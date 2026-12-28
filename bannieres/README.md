@@ -6,6 +6,8 @@ Une bannière par semaine s'affiche en haut de [mon profil](https://github.com/t
 
 **En ajouter une** : déposer ici `13-nom.svg` (1280 × 320), elle entre seule dans la rotation. Deux variantes facultatives : `13-nom.en.svg` pour la page anglaise, `13-nom.sombre.svg` pour le thème sombre.
 
+**En retoucher une** : les scripts qui les dessinent sont dans [`sources`](sources/README.md).
+
 ## 1. L'arbre de recherche
 
 *ShallowRed.* Trois recherches alpha-bêta s'enchaînent, sur des valeurs tirées au hasard. En pâle, les branches élaguées ; en épais, la meilleure ligne trouvée.
