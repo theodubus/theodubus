@@ -10,7 +10,7 @@
 
 Ingénieur en intelligence artificielle et science des données, formé à l'Université de Technologie de Compiègne et à Polytechnique Montréal. Je travaille autour du machine learning, du deep learning et des LLMs, surtout en Python ; mes projets personnels passent aussi par Rust, TypeScript et Kotlin.
 
-Mes projets récents sont développés avec des agents de code : je fixe le cap, je tranche les décisions, et l'agent écrit l'essentiel du code sous des contrôles automatiques. C'est de là qu'est né **socle**.
+Les agents de code peinent dès qu'un projet devient long ou ambitieux. J'ai donc créé **socle**, qui leur donne une mémoire et des garde-fous, et c'est avec lui que je développe la plupart de mes projets.
 
 📫 Me contacter : [LinkedIn](https://www.linkedin.com/in/th%C3%A9o-dubus)
 
@@ -20,7 +20,7 @@ Mes projets récents sont développés avec des agents de code : je fixe le cap,
 |---|---|---|
 | **[ShallowRed](https://github.com/theodubus/chess)** | Moteur d'échecs et son interface, [jouable en ligne](https://theodubus.github.io/chess/). Son évaluation est un réseau de neurones (NNUE) entraîné sur ses propres parties ; sa force est estimée à environ 3 450 Elo sur l'échelle CCRL 40/15 | Rust · TypeScript · WebAssembly |
 | **[RedactPDF](https://github.com/theodubus/RedactPDF)** | Caviardage de PDF en local : le contenu est supprimé du fichier, pas masqué, et un audit bloque l'export s'il y retrouve une cible | Python · FastAPI · React |
-| **[socle](https://github.com/theodubus/socle)** | Mémoire et garde-fous pour confier un projet de code à un agent d'IA sur la durée. Il équipe ShallowRed, JustCook et turtle_survival | Python |
+| **[socle](https://github.com/theodubus/socle)** | Mémoire et garde-fous pour confier un projet de code à un agent d'IA sur la durée. Il équipe notamment ShallowRed et JustCook | Python |
 
 ## 🧰 Autres projets
 

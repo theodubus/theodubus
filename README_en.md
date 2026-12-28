@@ -10,7 +10,7 @@
 
 AI and data science engineer, trained at the Université de Technologie de Compiègne and Polytechnique Montréal. I work on machine learning, deep learning and LLMs, mostly in Python; my personal projects also take me to Rust, TypeScript and Kotlin.
 
-My recent projects are built with coding agents: I set the direction and make the decisions, and the agent writes most of the code under automated checks. That is where **socle** comes from.
+Coding agents struggle once a project gets long or ambitious. So I built **socle**, which gives them memory and guardrails, and I now use it to develop most of my projects.
 
 📫 Get in touch: [LinkedIn](https://www.linkedin.com/in/th%C3%A9o-dubus)
 
@@ -20,7 +20,7 @@ My recent projects are built with coding agents: I set the direction and make th
 |---|---|---|
 | **[ShallowRed](https://github.com/theodubus/chess)** | A chess engine and its interface, [playable online](https://theodubus.github.io/chess/). It evaluates positions with a neural network (NNUE) trained on its own games; its strength is estimated at about 3450 Elo on the CCRL 40/15 scale | Rust · TypeScript · WebAssembly |
 | **[RedactPDF](https://github.com/theodubus/RedactPDF)** | Local PDF redaction: content is removed from the file, not covered up, and an audit blocks the export if it still finds a target | Python · FastAPI · React |
-| **[socle](https://github.com/theodubus/socle)** | Memory and guardrails for handing a codebase to an AI agent over the long run. ShallowRed, JustCook and turtle_survival run on it | Python |
+| **[socle](https://github.com/theodubus/socle)** | Memory and guardrails for handing a codebase to an AI agent over the long run. ShallowRed and JustCook, among others, run on it | Python |
 
 ## 🧰 Other projects
 
