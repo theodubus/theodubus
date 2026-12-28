@@ -11,6 +11,13 @@ pip install -r requirements.txt
 
 Il faut aussi Node : `dessiner.sh` installe les polices libres listées dans `package.json`.
 
+## La rotation
+
+Une bannière par semaine s'affiche sur le profil, à tour de rôle ; le changement se fait le lundi matin.
+
+- **Afficher une bannière précise** jusqu'au lundi suivant : onglet *Actions*, workflow [Bannière](https://github.com/theodubus/theodubus/actions/workflows/banniere.yml), *Run workflow*, puis son numéro.
+- **En ajouter une** : déposer `13-nom.svg` (1280 × 320) dans le dossier parent. Deux variantes facultatives : `13-nom.en.svg` pour la page anglaise, `13-nom.sombre.svg` pour le thème sombre.
+
 ## Les données
 
 Les scripts lisent `donnees/`, sans dépendre d'un autre dépôt. Pour les refaire :
