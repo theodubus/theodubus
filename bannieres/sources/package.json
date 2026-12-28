@@ -1,0 +1,15 @@
+{
+  "name": "bannieres",
+  "private": true,
+  "description": "Polices libres (OFL) des bannières, converties en tracés",
+  "dependencies": {
+    "@fontsource/alegreya": "6.0.1",
+    "@fontsource/archivo-black": "6.0.0",
+    "@fontsource/courier-prime": "6.0.0",
+    "@fontsource/fredoka": "6.0.0",
+    "@fontsource/ibm-plex-mono": "6.0.1",
+    "@fontsource/noto-sans-symbols-2": "6.0.0",
+    "@fontsource/silkscreen": "6.0.0",
+    "@fontsource/zilla-slab": "6.0.0"
+  }
+}

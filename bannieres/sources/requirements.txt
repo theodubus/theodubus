@@ -1,0 +1,5 @@
+fonttools==4.69.1
+brotli==1.2.1
+numpy==2.5.3
+pillow==13.0.0
+chess==2.1.0
