@@ -27,15 +27,7 @@ My recent projects are built with coding agents: I set the direction and make th
 | **[turtle_survival](https://github.com/theodubus/turtle_survival)** | A survival game with no engine and no dependencies, [playable online](https://theodubus.github.io/turtle_survival/) | JavaScript · canvas |
 | **[pdf2book](https://github.com/theodubus/pdf2book)** | Turns a PDF into a booklet, ready to print and fold | Python · tkinter |
 
-## 🎓 Student projects
-
-Group projects from my time at UTC.
-
-| Project | Description | Stack |
-|---|---|---|
-| **[Hitman](https://github.com/theodubus/UTC-IA02-Projet)** | An agent explores an unknown map using SAT reasoning, then plans its mission with A* | Python · SAT |
-| **[What will you PIC ?](https://github.com/theodubus/UTC-IC05-Projet)** | Customer profiles and purchase prediction from the till data of a student bar | Python · Jupyter |
-| **[Mazes by reinforcement](https://github.com/theodubus/UTC-TX-RL)** | A Q-learning agent learns to get through trapped mazes | Python · NumPy |
+🎓 And from my studies at UTC, as group work: [customer profiles and purchase prediction](https://github.com/theodubus/UTC-IC05-Projet), [SAT and A\* agent](https://github.com/theodubus/UTC-IA02-Projet), [Q-learning mazes](https://github.com/theodubus/UTC-TX-RL).
 
 ## 🐍 Contributions
 

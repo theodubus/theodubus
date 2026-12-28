@@ -27,15 +27,7 @@ Mes projets récents sont développés avec des agents de code : je fixe le cap,
 | **[turtle_survival](https://github.com/theodubus/turtle_survival)** | Jeu de survie sans moteur ni dépendance, [jouable en ligne](https://theodubus.github.io/turtle_survival/) | JavaScript · canvas |
 | **[pdf2book](https://github.com/theodubus/pdf2book)** | Transforme un PDF en livret prêt à imprimer et à plier | Python · tkinter |
 
-## 🎓 Projets d'études
-
-Menés en groupe à l'UTC.
-
-| Projet | Description | Stack |
-|---|---|---|
-| **[Hitman](https://github.com/theodubus/UTC-IA02-Projet)** | Un agent explore une carte inconnue en raisonnant par SAT, puis planifie sa mission avec A* | Python · SAT |
-| **[What will you PIC ?](https://github.com/theodubus/UTC-IC05-Projet)** | Profils de consommateurs et prédiction d'achat à partir des données de caisse d'un foyer étudiant | Python · Jupyter |
-| **[Labyrinthes par renforcement](https://github.com/theodubus/UTC-TX-RL)** | Un agent Q-learning apprend à traverser des labyrinthes piégés | Python · NumPy |
+🎓 Et de mes études à l'UTC, en groupe : [profils de consommateurs et prédiction d'achat](https://github.com/theodubus/UTC-IC05-Projet), [agent SAT et A\*](https://github.com/theodubus/UTC-IA02-Projet), [labyrinthes par Q-learning](https://github.com/theodubus/UTC-TX-RL).
 
 ## 🐍 Contributions
 
