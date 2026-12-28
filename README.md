@@ -9,6 +9,8 @@ Ingénieur en intelligence artificielle et science des données, formé à l'Uni
 
 Mes projets récents sont développés avec des agents de code : je fixe le cap, je tranche les décisions, et l'agent écrit l'essentiel du code sous des contrôles automatiques. C'est de là qu'est né **socle**.
 
+📫 Me contacter : [LinkedIn](https://www.linkedin.com/in/th%C3%A9o-dubus)
+
 ## 🗂️ À la une
 
 | Projet | Description | Stack |

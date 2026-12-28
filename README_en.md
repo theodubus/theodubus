@@ -9,6 +9,8 @@ AI and data science engineer, trained at the Université de Technologie de Compi
 
 My recent projects are built with coding agents: I set the direction and make the decisions, and the agent writes most of the code under automated checks. That is where **socle** comes from.
 
+📫 Get in touch: [LinkedIn](https://www.linkedin.com/in/th%C3%A9o-dubus)
+
 ## 🗂️ Featured
 
 | Project | Description | Stack |
