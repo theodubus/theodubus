@@ -10,7 +10,7 @@
 
 Ingénieur en intelligence artificielle et science des données, formé à l'Université de Technologie de Compiègne et à Polytechnique Montréal. Je travaille autour du machine learning, du deep learning et des LLMs, surtout en Python ; mes projets personnels passent aussi par Rust, TypeScript et Kotlin.
 
-Les agents de code peinent dès qu'un projet devient long ou ambitieux. J'ai donc créé **socle**, qui leur donne une mémoire et des garde-fous, et c'est avec lui que je développe la plupart de mes projets.
+Les agents de code peinent dès qu'un projet devient long ou ambitieux. J'ai donc créé **[socle](https://github.com/theodubus/socle)**, qui leur donne une mémoire et des garde-fous, et c'est avec lui que je développe la plupart de mes projets.
 
 📫 Me contacter : [LinkedIn](https://www.linkedin.com/in/th%C3%A9o-dubus)
 

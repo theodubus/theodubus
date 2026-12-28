@@ -10,7 +10,7 @@
 
 AI and data science engineer, trained at the Université de Technologie de Compiègne and Polytechnique Montréal. I work on machine learning, deep learning and LLMs, mostly in Python; my personal projects also take me to Rust, TypeScript and Kotlin.
 
-Coding agents struggle once a project gets long or ambitious. So I built **socle**, which gives them memory and guardrails, and I now use it to develop most of my projects.
+Coding agents struggle once a project gets long or ambitious. So I built **[socle](https://github.com/theodubus/socle)**, which gives them memory and guardrails, and I now use it to develop most of my projects.
 
 📫 Get in touch: [LinkedIn](https://www.linkedin.com/in/th%C3%A9o-dubus)
 
