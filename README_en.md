@@ -1,4 +1,7 @@
-<img src="images/svg/header.svg"></img>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theodubus/theodubus/banniere/en-sombre.svg">
+  <img src="https://raw.githubusercontent.com/theodubus/theodubus/banniere/en-clair.svg" alt="Théo Dubus" width="100%">
+</picture>
 
 <table align="right">
   <tr><td><a href="README.md"><img src="images/fr-flag.png" height="13"> Français</a></td></tr>
